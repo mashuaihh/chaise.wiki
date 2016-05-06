@@ -108,4 +108,5 @@ Protractor framework is supposed to take care of waiting for AngularJS async ope
 Ex. after selecting some attributes in sidebar, sometimes it takes chaise one or two seconds to display results in the content area. And protractor won't wait for it to finish automatically.
 
 Better ways can be used to ascertain that those asyncs are fninished.
-####
+####Sync with pages
+Normally protractor needs to sync with AngularJS page so that tests can be run. To "sync" is to specify the "ng-app" element in the conf file. 
